@@ -7,6 +7,7 @@ This directory contains the finite element method (FEM) multiphysics simulation 
 | File | Geometry | Coupled Physics | Study Type | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | `NOx_Projesi_2D.mph` | 2D Axisymmetric ($r = 0$) | Plasma (`plas`), Laminar Flow (`spf`), Heat Transfer in Fluids (`ht`) | Stationary & Time-Dependent | Reduced-order geometry for rapid parametric analysis and gas-phase reaction modeling. |
+| `NOx_Projesi_3D_withoutDATA.7z` | 3D Cylindrical Pin-to-Pin Reactor | Plasma (`plas`), Laminar Flow (`spf`), Heat Transfer in Solids and Fluids (`ht`) | Time-Dependent (BDF) | Compressed full 3D COMSOL model archive (75.74 MB). |
 | `NOx_Projesi_3D_2.mph` | 3D Reactor Configuration (v2) | Plasma (`plas`), Laminar Flow (`spf`), Heat Transfer (`ht`) | Time-Dependent | 3D geometry/configuration setup within GitHub file size limits. |
 
 ## Multiphysics Architecture
@@ -33,3 +34,4 @@ This directory contains the finite element method (FEM) multiphysics simulation 
 1. Open the desired `.mph` file in **COMSOL Multiphysics 6.1** (or newer) with the **Plasma Module** and **CFD / Heat Transfer** interfaces enabled.
 2. Navigate to **Component 1 -> Mesh 1** and click **Build All**.
 3. Navigate to **Study 1** and click **Compute** (`F8`).
+
