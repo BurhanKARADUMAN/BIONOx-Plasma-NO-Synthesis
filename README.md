@@ -32,3 +32,9 @@ The plasma-chemical behavior of BIONOx is modeled by the simultaneous solution o
 ## 📂 Repository Contents
 * `Engineering_Design_Rationale_Report.md`: Comprehensive R&D feasibility report containing thermodynamic non-equilibrium equations, $\mathrm{NO_2}$ oxidation kinetics, and numerical solver optimizations.
 * `Presentation_Slides_and_Notes.md`: Internship presentation document visualizing the project vision, architectural diagrams, and COMSOL time-concentration simulation graphs.
+
+## Multiphysics Simulations (COMSOL 6.1)
+
+The theoretical gas dynamics and cold plasma reactor architecture were modeled in **COMSOL Multiphysics 6.1** by coupling Plasma (`plas`), Laminar Flow (`spf`), and Heat Transfer (`ht`) interfaces across both 2D axisymmetric and 3D reactor geometries.
+
+* Model files, mesh/DOF metrics, and reproducibility notes are documented in [`simulations/`](./simulations/README.md).
